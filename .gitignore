@@ -1,0 +1,106 @@
+# Root repo ignore rules
+# =====================
+
+# Python virtual environment
+env/
+.venv/
+venv/
+
+# Editor and IDE files
+.idea/
+.vscode/
+*.iml
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Flutter build or temporary files outside frontend
+/build/
+**/build/
+
+# Secrets
+*.key
+*.pem
+*.p12
+*.jks
+*.keystore
+
+# Optional package lock / dependency directories if present
+node_modules/
+
+
+
+
+
+# ==========================================
+# 1. Top-Level / Root Secrets & Virtual Environments
+# ==========================================
+env/
+.venv/
+venv/
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+
+# ==========================================
+# 2. Backend Specific Rules (FastAPI & ML)
+# ==========================================
+backend/serviceAccountKey.json
+backend/src/ml/dataset/
+backend/src/ml/dataset*/
+backend/mobiact_features.csv
+backend/xgboost_anomaly_model.json
+
+# Python Bytecode & Logs
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+coverage/
+*.log
+
+# ==========================================
+# 3. Frontend Specific Rules (Flutter & Dart)
+# ==========================================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+**/build/
+
+# Android & iOS Local Build Artifacts
+frontend/android/local.properties
+frontend/android/.gradle/
+frontend/android/app/build/
+frontend/ios/Pods/
+frontend/ios/.symlinks/
+**/ephemeral/
+
+# ==========================================
+# 4. OS & IDE System junk
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+*.iml
+.vscode/
